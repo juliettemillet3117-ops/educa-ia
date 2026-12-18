@@ -1,0 +1,10 @@
+EDUCA IA — publication web
+
+Ce dossier contient index.html, la page d’accueil du site.
+Pour publier sur GitHub Pages, téléversez index.html à la racine du dépôt educa-ia.
+
+Limites importantes : cette version est une application statique. Les profils et progrès sont enregistrés dans le navigateur de chaque utilisateur (localStorage) et ne sont pas partagés entre appareils ou comptes. GitHub Pages ne fournit pas de comptes utilisateurs ni de base de données.
+
+La veille automatique Windows (scripts .bat/.ps1) n’est pas incluse dans cette archive de publication web ; elle ne met pas à jour automatiquement les cours du site.
+
+Aucun paiement ni clé API n’est nécessaire pour publier cette version statique.
